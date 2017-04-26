@@ -148,6 +148,12 @@ The three annotations are used to separate "Layers" in your application,
 * Service Hold business Logic, Calculations etc.
 * Repository are the DAOs (Data Access Objects), they access the database directly.
 
+What you just achieved is Separation of concerns or tasks.
+
+Imagine if there were only one annotation @Controller, then this component will have dispatching, business logic and accessing database all mixed, so dirty code!
+
+
+
 
 
 
