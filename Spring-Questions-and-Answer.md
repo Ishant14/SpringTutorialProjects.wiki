@@ -152,6 +152,26 @@ What you just achieved is Separation of concerns or tasks.
 
 Imagine if there were only one annotation @Controller, then this component will have dispatching, business logic and accessing database all mixed, so dirty code!
 
+### **What is the difference between @Controller and @RestController ?**
+
+@Controller is used to mark classes as Spring MVC Controller.
+@RestController is a convenience annotation that does nothing more than adding the @Controller and @ResponseBody annotations (see: Javadoc)
+
+So the following two controller definitions should do the same
+
+```
+@Controller
+@ResponseBody
+public class MyController { }
+```
+
+```
+@RestController
+public class MyRestController { }
+```
+
+Good Reference : https://www.genuitec.com/spring-frameworkrestcontroller-vs-controller/
+
 
 
 
